@@ -1,0 +1,37 @@
+body {
+    background: linear-gradient(to bottom, #74b9ff, #dfe6e9);
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 30px;
+}
+
+h1 {
+    text-align: center;
+    color: white;
+    background: #0984e3;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+h2 {
+    background: #00b894;
+    color: white;
+    padding: 10px;
+    border-radius: 8px;
+    margin-top: 25px;
+}
+
+p {
+    background: white;
+    padding: 12px;
+    margin: 8px 0;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+p:hover {
+    transform: translateX(10px);
+    background: #dfe6e9;
+}
